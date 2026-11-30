@@ -11,7 +11,7 @@ The method is a framework that leverages the dynamic nature of social networks t
 ## Quick Start
 
 ### Dataset Preparation
-The original datasets are available at [Twibot-20](https://github.com/BunsenFeng/TwiBot-20) and [Twibot-22](https://github.com/LuoUndergradXJTU/TwiBot-22). 
+The original datasets are available at [Twibot-20](https://github.com/BunsenFeng/TwiBot-20). 
 
 For Twibot-20:
 
@@ -21,18 +21,10 @@ For Twibot-20:
 
 3. Run `preprocess.py` to generate the graph snapshots.
 
-For Twibot-22:
-
-The only difference is that Twibot-22 doesn't provide the `node.json` file. Instead, it provides `user.json`. So put the `user.json` in the `\raw` folder.
-
-Other steps are the same as Twibot-20.
-
 ### Train and Test
 ```python
 # For Twibot-20, run the following commands
 python main.py --dataset_name "Twibot-20" --batch_size 64 --hidden_dim 128 --weight_decay 1e-2 --structural_learning_rate 1e-4 --temporal_learning_rate 1e-5
-# For Twibot-22, run the following commands
-python main.py --dataset_name "Twibot-22" --batch_size 256 --hidden_dim 64 --weight_decay 5e-2 --structural_learning_rate 5e-4 --temporal_learning_rate 5e-5
 
 ```
 
