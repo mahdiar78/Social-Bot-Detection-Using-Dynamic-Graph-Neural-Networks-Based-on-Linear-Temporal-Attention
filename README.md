@@ -1,4 +1,4 @@
-# BotDGT: Dynamicity-aware Social Network Bot Detection with Dynamic Graph Transformers
+# Social Bot Detection Using Dynamic Graph Neural Networks Based on Linear Temporal Attention
 Implementation for the paper "BotDGT: Dynamicity-aware Social Network Bot Detection with Dynamic Graph Transformers". 
 
 [IJCAI Official Version](https://dl.acm.org/doi/abs/10.24963/ijcai.2024/646) 
