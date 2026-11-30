@@ -21,10 +21,4 @@ For Twibot-20:
 
 3. Run `preprocess.py` to generate the graph snapshots.
 
-### Train and Test
-```python
-# For Twibot-20, run the following commands
-python main.py --dataset_name "Twibot-20" --batch_size 64 --hidden_dim 128 --weight_decay 1e-2 --structural_learning_rate 1e-4 --temporal_learning_rate 1e-5
-
-```
 
